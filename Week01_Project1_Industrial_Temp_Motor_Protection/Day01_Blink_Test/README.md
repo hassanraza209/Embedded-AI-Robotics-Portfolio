@@ -31,4 +31,4 @@ Verify that the Wokwi virtual lab environment is working correctly before starti
 - `#define` for clean code
 
 ## 👤 Author
-[Aapka Naam] — BSc Electrical Engineering, Riphah International University (2026)
+Muhammad Hassan Raza — BSc Electrical Engineering, Riphah International University (2026)
