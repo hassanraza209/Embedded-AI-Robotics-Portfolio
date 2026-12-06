@@ -3,7 +3,7 @@
 **Name:** Muhammad Hassan Raza 
 **Degree:** BSc Electrical Engineering (2026) — Riphah International University  
 **Target Roles:** Graduate Embedded Engineer | Junior Computer Vision Engineer | Graduate Automation Engineer  
-**Target Countries:** Ireland (CSEP) | Austria (RWR Card)
+
 
 ## 16-Week Plan Progress
 - [ ] Week 1 — Setup + Project 1: Industrial Temp & Motor Protection System
