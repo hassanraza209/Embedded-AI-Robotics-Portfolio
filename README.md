@@ -24,5 +24,5 @@
 Coming soon — updated weekly.
 
 ## Contact
-- LinkedIn: [link]
+- LinkedIn: 
 - Email: mhassanabbasi04@gmail.com
